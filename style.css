@@ -1,0 +1,33 @@
+/* universal selector */
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+.main {
+    display:flex;
+}
+.sidebar{ 
+    width:15%; 
+    background-color: #000000;
+    color:white;
+    height:100vh;
+
+}
+.page-content{
+    width:85%;
+    padding:20px;
+}
+.cards{
+    padding:40px;
+    border:1px solid black;
+    margin: 10px;
+}
+.cards-section{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
